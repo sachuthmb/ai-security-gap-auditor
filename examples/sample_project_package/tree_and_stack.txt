@@ -1,0 +1,8 @@
+Stack: Node.js (Express) + MongoDB + React
+Files:
+├── backend/
+│   ├── server.js
+│   ├── package.json
+│   └── .env          <-- accidentally committed
+└── frontend/
+    └── src/App.jsx
